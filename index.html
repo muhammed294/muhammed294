@@ -7,14 +7,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Syne:wght@400..800&display=swap" rel="stylesheet">
     <link rel="icon" href="Assets/favicon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
     <link rel="stylesheet" href="index.css">
     <title>Muhammed Harun | Full-stack Developer</title>
     <meta name="description" content="Portfolio of Muhammed Harun, a Full-stack developer building clean, maintainable, and thoughtful digital experiences.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Muhammed Harun | Full-stack Developer">
     <meta property="og:description" content="Portfolio of Muhammed Harun, a Full-stack developer building clean, maintainable, and thoughtful digital experiences.">
-    <meta property="og:image" content="https://mhmd-242.vercel.app/Assets/social-preview.png">
-    <meta property="og:url" content="https://mhmd-242.vercel.app/">
 </head>
 <body>
     <header>
@@ -47,7 +46,7 @@
                 <li><a href="#skills" class="nav__links-mobile">Skills</a></li>
                 <li><a href="#projects" class="nav__links-mobile">Projects</a></li>
                 <li><a href="#contact" class="nav__links-mobile">Contact</a></li>
-                <li><a href="" class="nav__links-mobile nav__links-mobile--cta" download>
+                <li><a href="#" class="nav__links-mobile nav__links-mobile--cta">
                         Download CV
                         <svg xmlns="http://www.w3.org/2000/svg" class="contact__link-mobile-cta-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M7 7h10v10"></path>
@@ -63,7 +62,7 @@
                 <li><a href="#contact" class="nav__links-desktop">Contact</a></li>
             </ul>
             <ul class="nav__cta-desktop">
-                <li><a href="" class="nav__link-cta-desktop" download>
+                <li><a href="#" class="nav__link-cta-desktop">
                         Download CV
                         <svg xmlns="http://www.w3.org/2000/svg" class="contact__link-cta-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M7 7h10v10"></path>
@@ -97,25 +96,10 @@
                     <img src="Assets/mypicture.jpg" alt="Muhammed Harun" class="about__my-picture">
                 </div>
                 <div class="about__content">
-                    <p class="about__paragraph">
-                        I'm Muhammed Harun, a Full-stack developer based in Addis Ababa, Ethiopia, 
-                        currently studying Computer Science at Haramaya University.
-                    </p>
-                    <p class="about__paragraph">
-                        I started programming in 2022/2023 with a little HTML, CSS, and JS, 
-                        then paused due to personal challenges and a lack of consistency. 
-                        I resumed in April 2026, starting with an introduction to C++, 
-                        and by the end of June made a deliberate pivot to Full-stack development 
-                        to pursue better opportunities in the market.
-                    </p>
-                    <p class="about__paragraph">
-                        That "master it or don't bother" approach still shapes how I work, 
-                        I don't move to the next technology until I actually understand the one I'm on.
-                    </p>
-                    <p class="about__paragraph">
-                        I'm looking to connect with people and teams building thoughtful, 
-                        well-crafted digital products, reach out if that's you.
-                    </p>
+                    <p class="about__paragraph">I'm Muhammed Harun, a Computer Science student at Haramaya University and a full-stack developer based in Addis Ababa, Ethiopia.</p>
+                    <p class="about__paragraph">My journey started with curiosity about how websites and applications work behind the scenes, and grew into a serious commitment to building practical software.</p>
+                    <p class="about__paragraph">I learn by doing: understand a concept, implement it, solve problems, and apply it in projects, from React and Node.js apps with MySQL to object-oriented programs in Java.</p>
+                    <p class="about__paragraph">My goal is to become a software engineer who can design, test, and deploy reliable applications that solve real-world problems.</p>
                     <a href="#contact" class="about__cta-link">
                         Contact Me
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="about__cta-link-svg">
@@ -135,12 +119,18 @@
                         <img src="Assets/html.png" alt="html" class="skills__frontend-images-img">
                         <img src="Assets/css.png" alt="css" class="skills__frontend-images-img">
                     </div>
+                    <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">Bootstrap</span><span class="tag">JavaScript</span><span class="tag">React.js</span></div>
+                </div>
+                <div class="skills__frontend surface-card">
+                    <h3>Backend &amp; Languages</h3>
+                    <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MySQL</span><span class="tag">Java</span><span class="tag">C++</span></div>
                 </div>
                 <div class="skills__tools surface-card">
                     <h3>Tools</h3>
                     <div class="skills__tools-images">
                         <img src="Assets/git.png" alt="git" class="skills__tools-images-img">
                     </div>
+                    <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">IntelliJ IDEA</span><span class="tag">Postman</span><span class="tag">XAMPP</span></div>
                 </div>
             </div>
         </section>
@@ -148,68 +138,117 @@
         <section class="projects" id="projects">
             <h2 class="projects__heading">Projects</h2>
             <div class="projects__wrapper">
-                <div class="projects__dataset surface-card">
-                    <div class="projects__image-wrapper">
-                        <a href="https://dataset-et-clone.vercel.app/" class="projects__image-link" target="_blank">
-                            <img src="Assets/ss-dataset-clone.png" alt="ss-dataset-clone" class="projects__img">
-                        </a>
-                    </div>
+              <div class="row row-cols-1 row-cols-md-2 g-3">
+                <div class="col">
+                  <div class="projects__dataset surface-card h-100">
+                    <div class="projects__image-wrapper"><a href="https://github.com/muhammed294/clinic-and-pharmacy-management-system" class="projects__image-link" target="_blank" rel="noopener"><img src="Assets/clinic-and-pharmacy-management-system.svg" alt="Clinic &amp; Pharmacy System" class="projects__img"></a></div>
                     <div class="projects__info">
-                        <div class="projects__info-heading">
-                            <h3 class="projects__info-title">Dataset.ET Clone</h3>
-                            <div class="projects__info-external-links">
-                                <a href="https://github.com/mhmd-242/Dataset.ET-Clone" class="projects__info-links" target="_blank" aria-label="Dataset.ET Clone source code on GitHub">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="projects__info-links-svg projects__info-links-svg-gh">
+                        <div class="d-flex justify-content-between gap-2 mb-2">
+                            <h3 class="projects__info-title">Clinic &amp; Pharmacy System</h3>
+                            <div class="d-flex gap-3"><a href="https://github.com/muhammed294/clinic-and-pharmacy-management-system" class="projects__info-links" target="_blank" rel="noopener" aria-label="Clinic &amp; Pharmacy System source code"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="projects__info-links-svg projects__info-links-svg-gh">
                                         <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                                    </svg>
-                                </a>
-                                <a href="https://dataset-et-clone.vercel.app/" class="projects__info-links" target="_blank" aria-label="Dataset.ET Clone live demo">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 12 13" class="projects__info-links-svg">
-                                        <path d="M5.60002 0.899994C5.82094 0.899994 6.00002 1.07908 6.00002 1.29999C6.00002 1.52091 5.82094 1.69999 5.60002 1.69999H1.60002C1.37911 1.69999 1.20002 1.87908 1.20002 2.09999V10.9C1.20002 11.1209 1.37911 11.3 1.60002 11.3H10.4C10.6209 11.3 10.8 11.1209 10.8 10.9V6.89999C10.8 6.67908 10.9791 6.49999 11.2 6.49999C11.4209 6.49999 11.6 6.67908 11.6 6.89999V10.9C11.6 11.5627 11.0628 12.1 10.4 12.1H1.60002C0.937283 12.1 0.400024 11.5627 0.400024 10.9V2.09999C0.400024 1.43725 0.937283 0.899994 1.60002 0.899994H5.60002ZM11.2 0.899994C11.2299 0.899994 11.2598 0.903486 11.2891 0.91015C11.3078 0.91442 11.3259 0.920467 11.3438 0.927338C11.3496 0.9296 11.3552 0.932601 11.361 0.93515C11.3771 0.942258 11.3927 0.950169 11.4078 0.959369C11.414 0.963129 11.4206 0.966183 11.4266 0.970306C11.4466 0.984054 11.4654 0.999763 11.4828 1.01718L11.5344 1.07968C11.5431 1.09292 11.5485 1.1079 11.5555 1.12187C11.56 1.13085 11.5657 1.13915 11.5696 1.14843C11.5832 1.18169 11.5911 1.21637 11.5953 1.25156C11.5973 1.26761 11.6 1.28365 11.6 1.29999V4.49999C11.6 4.72091 11.4209 4.89999 11.2 4.89999C10.9791 4.89999 10.8 4.72091 10.8 4.49999V2.26562L7.48284 5.58281C7.32663 5.73902 7.07342 5.73902 6.91721 5.58281C6.761 5.4266 6.761 5.17339 6.91721 5.01718L10.2344 1.69999H8.00003C7.77911 1.69999 7.60003 1.52091 7.60003 1.29999C7.60003 1.07908 7.77911 0.899994 8.00003 0.899994H11.2Z" fill="currentColor"></path>
-                                    </svg>
-                                </a>
-                            </div>
+                                    </svg></a></div>
                         </div>
-                        <p class="projects__info-description">A frontend clone of Dataset.ET - An open
-                            infrastructure of Ethiopian language AI
-                        </p>
-                        <div class="projects__info-tech-stack">
-                            <img src="Assets/html-tech.png" alt="html logo" class="projects__stack-img">
-                            <img src="Assets/css-tech.png" alt="css logo" class="projects__stack-img">
-                        </div>
+                        <p class="projects__info-description">Manages clinic and pharmacy workflow and tracks revenue and profit.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">React</span><span class="tag">Express</span><span class="tag">MySQL</span></div>
                     </div>
+                  </div>
                 </div>
-                <div class="projects__anthropic surface-card">
-                    <div class="projects__image-wrapper">
-                        <a href="https://anthropic-homepage-clone.vercel.app/" class="projects__image-link" target="_blank">
-                            <img src="Assets/ss-anthropic-clone.png" alt="ss-anthropic-clone" class="projects__img">
-                        </a>
-                    </div>
+                <div class="col">
+                  <div class="projects__dataset surface-card h-100">
+                    <div class="projects__image-wrapper"><a href="https://sneakers-store-iz37.onrender.com" class="projects__image-link" target="_blank" rel="noopener"><img src="Assets/luxury-fashion-store.svg" alt="Luxury Fashion Store" class="projects__img"></a></div>
                     <div class="projects__info">
-                        <div class="projects__info-heading">
-                            <h3 class="projects__info-title">Anthropic.com Clone</h3>
-                            <div class="projects__info-external-links">
-                                <a href="https://github.com/mhmd-242/Anthropic-Homepage-Clone-CSS" class="projects__info-links" target="_blank" aria-label="Anthropic.com Clone source code on GitHub">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="projects__info-links-svg projects__info-links-svg-gh">
+                        <div class="d-flex justify-content-between gap-2 mb-2">
+                            <h3 class="projects__info-title">Luxury Fashion Store</h3>
+                            <div class="d-flex gap-3"><a href="https://github.com/muhammed294/Luxury-Fashion-store" class="projects__info-links" target="_blank" rel="noopener" aria-label="Luxury Fashion Store source code"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="projects__info-links-svg projects__info-links-svg-gh">
                                         <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                                    </svg>
-                                </a>
-                                <a href="https://anthropic-homepage-clone.vercel.app/" class="projects__info-links" target="_blank" aria-label="Anthropic.com Clone live demo">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 12 13" class="projects__info-links-svg">
+                                    </svg></a><a href="https://sneakers-store-iz37.onrender.com" class="projects__info-links" target="_blank" rel="noopener" aria-label="Luxury Fashion Store live demo"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 12 13" class="projects__info-links-svg">
                                         <path d="M5.60002 0.899994C5.82094 0.899994 6.00002 1.07908 6.00002 1.29999C6.00002 1.52091 5.82094 1.69999 5.60002 1.69999H1.60002C1.37911 1.69999 1.20002 1.87908 1.20002 2.09999V10.9C1.20002 11.1209 1.37911 11.3 1.60002 11.3H10.4C10.6209 11.3 10.8 11.1209 10.8 10.9V6.89999C10.8 6.67908 10.9791 6.49999 11.2 6.49999C11.4209 6.49999 11.6 6.67908 11.6 6.89999V10.9C11.6 11.5627 11.0628 12.1 10.4 12.1H1.60002C0.937283 12.1 0.400024 11.5627 0.400024 10.9V2.09999C0.400024 1.43725 0.937283 0.899994 1.60002 0.899994H5.60002ZM11.2 0.899994C11.2299 0.899994 11.2598 0.903486 11.2891 0.91015C11.3078 0.91442 11.3259 0.920467 11.3438 0.927338C11.3496 0.9296 11.3552 0.932601 11.361 0.93515C11.3771 0.942258 11.3927 0.950169 11.4078 0.959369C11.414 0.963129 11.4206 0.966183 11.4266 0.970306C11.4466 0.984054 11.4654 0.999763 11.4828 1.01718L11.5344 1.07968C11.5431 1.09292 11.5485 1.1079 11.5555 1.12187C11.56 1.13085 11.5657 1.13915 11.5696 1.14843C11.5832 1.18169 11.5911 1.21637 11.5953 1.25156C11.5973 1.26761 11.6 1.28365 11.6 1.29999V4.49999C11.6 4.72091 11.4209 4.89999 11.2 4.89999C10.9791 4.89999 10.8 4.72091 10.8 4.49999V2.26562L7.48284 5.58281C7.32663 5.73902 7.07342 5.73902 6.91721 5.58281C6.761 5.4266 6.761 5.17339 6.91721 5.01718L10.2344 1.69999H8.00003C7.77911 1.69999 7.60003 1.52091 7.60003 1.29999C7.60003 1.07908 7.77911 0.899994 8.00003 0.899994H11.2Z" fill="currentColor"></path>
-                                    </svg>
-                                </a>
-                            </div>
+                                    </svg></a></div>
                         </div>
-                        <p class="projects__info-description">A frontend clone of Anthropic.com - an artificial
-                            intelligence safety and research company
-                        </p>
-                        <div class="projects__info-tech-stack">
-                            <img src="Assets/html-tech.png" alt="html logo" class="projects__stack-img">
-                            <img src="Assets/css-tech.png" alt="css logo" class="projects__stack-img">
-                        </div>
+                        <p class="projects__info-description">An e-commerce store with authentication, backend APIs and a database.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">HTML</span><span class="tag">Express</span><span class="tag">MySQL</span></div>
                     </div>
+                  </div>
                 </div>
+                <div class="col">
+                  <div class="projects__dataset surface-card h-100">
+                    <div class="projects__image-wrapper"><a href="https://github.com/muhammed294/dube-management-system" class="projects__image-link" target="_blank" rel="noopener"><img src="Assets/dube-management-system.svg" alt="Dube Management System" class="projects__img"></a></div>
+                    <div class="projects__info">
+                        <div class="d-flex justify-content-between gap-2 mb-2">
+                            <h3 class="projects__info-title">Dube Management System</h3>
+                            <div class="d-flex gap-3"><a href="https://github.com/muhammed294/dube-management-system" class="projects__info-links" target="_blank" rel="noopener" aria-label="Dube Management System source code"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="projects__info-links-svg projects__info-links-svg-gh">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg></a></div>
+                        </div>
+                        <p class="projects__info-description">Manages customers, products, credit sales and payments.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">React</span><span class="tag">Express</span><span class="tag">MySQL</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="projects__dataset surface-card h-100">
+                    <div class="projects__image-wrapper"><a href="https://muhammed294.github.io/Weather-app/" class="projects__image-link" target="_blank" rel="noopener"><img src="Assets/weather-app.svg" alt="Weather App" class="projects__img"></a></div>
+                    <div class="projects__info">
+                        <div class="d-flex justify-content-between gap-2 mb-2">
+                            <h3 class="projects__info-title">Weather App</h3>
+                            <div class="d-flex gap-3"><a href="https://github.com/muhammed294/Weather-app" class="projects__info-links" target="_blank" rel="noopener" aria-label="Weather App source code"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="projects__info-links-svg projects__info-links-svg-gh">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg></a><a href="https://muhammed294.github.io/Weather-app/" class="projects__info-links" target="_blank" rel="noopener" aria-label="Weather App live demo"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 12 13" class="projects__info-links-svg">
+                                        <path d="M5.60002 0.899994C5.82094 0.899994 6.00002 1.07908 6.00002 1.29999C6.00002 1.52091 5.82094 1.69999 5.60002 1.69999H1.60002C1.37911 1.69999 1.20002 1.87908 1.20002 2.09999V10.9C1.20002 11.1209 1.37911 11.3 1.60002 11.3H10.4C10.6209 11.3 10.8 11.1209 10.8 10.9V6.89999C10.8 6.67908 10.9791 6.49999 11.2 6.49999C11.4209 6.49999 11.6 6.67908 11.6 6.89999V10.9C11.6 11.5627 11.0628 12.1 10.4 12.1H1.60002C0.937283 12.1 0.400024 11.5627 0.400024 10.9V2.09999C0.400024 1.43725 0.937283 0.899994 1.60002 0.899994H5.60002ZM11.2 0.899994C11.2299 0.899994 11.2598 0.903486 11.2891 0.91015C11.3078 0.91442 11.3259 0.920467 11.3438 0.927338C11.3496 0.9296 11.3552 0.932601 11.361 0.93515C11.3771 0.942258 11.3927 0.950169 11.4078 0.959369C11.414 0.963129 11.4206 0.966183 11.4266 0.970306C11.4466 0.984054 11.4654 0.999763 11.4828 1.01718L11.5344 1.07968C11.5431 1.09292 11.5485 1.1079 11.5555 1.12187C11.56 1.13085 11.5657 1.13915 11.5696 1.14843C11.5832 1.18169 11.5911 1.21637 11.5953 1.25156C11.5973 1.26761 11.6 1.28365 11.6 1.29999V4.49999C11.6 4.72091 11.4209 4.89999 11.2 4.89999C10.9791 4.89999 10.8 4.72091 10.8 4.49999V2.26562L7.48284 5.58281C7.32663 5.73902 7.07342 5.73902 6.91721 5.58281C6.761 5.4266 6.761 5.17339 6.91721 5.01718L10.2344 1.69999H8.00003C7.77911 1.69999 7.60003 1.52091 7.60003 1.29999C7.60003 1.07908 7.77911 0.899994 8.00003 0.899994H11.2Z" fill="currentColor"></path>
+                                    </svg></a></div>
+                        </div>
+                        <p class="projects__info-description">A weather app that shows forecasts using API data.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="projects__dataset surface-card h-100">
+                    <div class="projects__image-wrapper"><a href="https://github.com/muhammed294/Apple-web-with-react" class="projects__image-link" target="_blank" rel="noopener"><img src="Assets/apple-web-with-react.svg" alt="Apple Web Clone" class="projects__img"></a></div>
+                    <div class="projects__info">
+                        <div class="d-flex justify-content-between gap-2 mb-2">
+                            <h3 class="projects__info-title">Apple Web Clone</h3>
+                            <div class="d-flex gap-3"><a href="https://github.com/muhammed294/Apple-web-with-react" class="projects__info-links" target="_blank" rel="noopener" aria-label="Apple Web Clone source code"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="projects__info-links-svg projects__info-links-svg-gh">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg></a></div>
+                        </div>
+                        <p class="projects__info-description">A frontend clone of a product website, built with React components.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">React</span><span class="tag">CSS</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="projects__dataset surface-card h-100">
+                    <div class="projects__image-wrapper"><a href="https://github.com/muhammed294/90-days-mastering-java-challenge" class="projects__image-link" target="_blank" rel="noopener"><img src="Assets/90-days-mastering-java-challenge.svg" alt="90 Days of Java" class="projects__img"></a></div>
+                    <div class="projects__info">
+                        <div class="d-flex justify-content-between gap-2 mb-2">
+                            <h3 class="projects__info-title">90 Days of Java</h3>
+                            <div class="d-flex gap-3"><a href="https://github.com/muhammed294/90-days-mastering-java-challenge" class="projects__info-links" target="_blank" rel="noopener" aria-label="90 Days of Java source code"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="projects__info-links-svg projects__info-links-svg-gh">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg></a></div>
+                        </div>
+                        <p class="projects__info-description">Daily practice programs from my Java mastery challenge.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">Java</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="projects__dataset surface-card h-100">
+                    <div class="projects__image-wrapper"><a href="https://github.com/muhammed294/MHs-Portfolio-Vibe-Coded" class="projects__image-link" target="_blank" rel="noopener"><img src="Assets/mhs-portfolio-vibe-coded.svg" alt="Vibe-Coded Portfolio" class="projects__img"></a></div>
+                    <div class="projects__info">
+                        <div class="d-flex justify-content-between gap-2 mb-2">
+                            <h3 class="projects__info-title">Vibe-Coded Portfolio</h3>
+                            <div class="d-flex gap-3"><a href="https://github.com/muhammed294/MHs-Portfolio-Vibe-Coded" class="projects__info-links" target="_blank" rel="noopener" aria-label="Vibe-Coded Portfolio source code"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="projects__info-links-svg projects__info-links-svg-gh">
+                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg></a></div>
+                        </div>
+                        <p class="projects__info-description">An AI-assisted portfolio experiment.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-3"><span class="tag">Web</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
         </section>
 
@@ -220,8 +259,8 @@
                 <div class="contact__send-message-wrapper surface-card">
                     <div class="contact__send-message">
                         <h3 class="contact__send-message-heading">Contact me on email</h3>
-                        <a href="mailto:muhammedoumer000@gmail.com" class="contact__send-message-email">
-                            <h3 class="contact__send-email">muhammedoumer000@gmail.com</h3>
+                        <a href="mailto:Muhammed340111@gmail.com" class="contact__send-message-email">
+                            <h3 class="contact__send-email">Muhammed340111@gmail.com</h3>
                             <div class="contact__send-message-email-go">
                                 Go to Email
                                 <svg xmlns="http://www.w3.org/2000/svg" class="contact__send-message-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -249,64 +288,64 @@
                 <div class="contact__links surface-card">
                     <div class="contact__socials">
                         <h3 class="contact__socials-heading">You can find me on</h3>
-                        <a href="https://www.linkedin.com/in/mhmd242/" class="contact__socials-link" target="_blank">             
+                        <a href="https://linkedin.com/in/muhammed294" class="contact__socials-link" target="_blank">             
                             <svg viewBox="0 0 128 128" class="contact__socials-link-svg">
                                 <path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"></path>
                             </svg>
                             <div class="contact__socials-link-name-wrapper">
-                                <p class="contact__socials-link-name">@mhmd242</p>
+                                <p class="contact__socials-link-name">@muhammed294</p>
                                 <svg xmlns="http://www.w3.org/2000/svg" class="contact__socials-link-svg-top-right" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M7 7h10v10"></path>
                                     <path d="M7 17 17 7"></path>
                                 </svg>
                             </div>
                         </a>
-                        <a href="https://x.com/mhmd_2427" class="contact__socials-link" target="_blank">
+                        <a href="https://x.com/MuhammedHa44176" class="contact__socials-link" target="_blank">
                             <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="contact__socials-link-svg">
                                 <title>X</title>
                                 <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
                             </svg>
                             <div class="contact__socials-link-name-wrapper">
-                                <p class="contact__socials-link-name">@mhmd_2427</p>
+                                <p class="contact__socials-link-name">@MuhammedHa44176</p>
                                 <svg xmlns="http://www.w3.org/2000/svg" class="contact__socials-link-svg-top-right" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M7 7h10v10"></path>
                                     <path d="M7 17 17 7"></path>
                                 </svg>
                             </div>
                         </a>
-                        <a href="https://github.com/mhmd-242" class="contact__socials-link" target="_blank">
+                        <a href="https://github.com/muhammed294" class="contact__socials-link" target="_blank">
                             <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="contact__socials-link-svg">
                                 <title>GitHub</title>
                                 <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
                             </svg>
                             <div class="contact__socials-link-name-wrapper">
-                                <p class="contact__socials-link-name">@mhmd-242</p>
+                                <p class="contact__socials-link-name">@muhammed294</p>
                                 <svg xmlns="http://www.w3.org/2000/svg" class="contact__socials-link-svg-top-right" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M7 7h10v10"></path>
                                     <path d="M7 17 17 7"></path>
                                 </svg>
                             </div>
                         </a>
-                        <a href="https://t.me/mhmd_242" class="contact__socials-link" target="_blank">
+                        <a href="https://t.me/muhammed294" class="contact__socials-link" target="_blank">
                             <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="contact__socials-link-svg">
                                 <title>Telegram</title>
                                 <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
                             </svg>
                             <div class="contact__socials-link-name-wrapper">
-                                <p class="contact__socials-link-name">@mhmd_242</p>
+                                <p class="contact__socials-link-name">@muhammed294</p>
                                 <svg xmlns="http://www.w3.org/2000/svg" class="contact__socials-link-svg-top-right" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M7 7h10v10"></path>
                                     <path d="M7 17 17 7"></path>
                                 </svg>
                             </div>
                         </a>
-                        <a href="https://wa.me/251934958052" class="contact__socials-link" target="_blank">
+                        <a href="https://wa.me/251930845215" class="contact__socials-link" target="_blank">
                             <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="contact__socials-link-svg">
                                 <title>WhatsApp</title>
                                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
                             </svg>
                             <div class="contact__socials-link-name-wrapper">
-                                <p class="contact__socials-link-name">+251934958052</p>
+                                <p class="contact__socials-link-name">+251930845215</p>
                                 <svg xmlns="http://www.w3.org/2000/svg" class="contact__socials-link-svg-top-right" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M7 7h10v10"></path>
                                     <path d="M7 17 17 7"></path>
@@ -320,7 +359,7 @@
                             <p class="contact_status-text">OPEN TO WORK</p>
                         </div>
                         <h3 class="contact__available">I'm open to Full-stack developer roles</h3>
-                        <a href="" class="contact__download-cv" download>
+                        <a href="#" class="contact__download-cv">
                             Download CV
                             <svg xmlns="http://www.w3.org/2000/svg" class="contact__download-cv-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M7 7h10v10"></path>
@@ -339,30 +378,30 @@
             <p>Full-stack Developer. Addis ababa, Ethiopia</p>
         </div>
         <div class="footer__links-wrapper">
-            <a href="https://www.linkedin.com/in/mhmd242/" class="footer__links" target="_blank" aria-label="LinkedIn">   
+            <a href="https://linkedin.com/in/muhammed294" class="footer__links" target="_blank" aria-label="LinkedIn">   
                 <svg viewBox="0 0 128 128" class="footer__links-svg">
                     <path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"></path>
                 </svg>
             </a>
-            <a href="https://x.com/mhmd_2427" class="footer__links" target="_blank" aria-label="X">
+            <a href="https://x.com/MuhammedHa44176" class="footer__links" target="_blank" aria-label="X">
                 <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="footer__links-svg">
                     <title>X</title>
                     <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
                 </svg>
             </a>
-            <a href="https://github.com/mhmd-242" class="footer__links" target="_blank" aria-label="Github">
+            <a href="https://github.com/muhammed294" class="footer__links" target="_blank" aria-label="Github">
                 <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="footer__links-svg">
                     <title>GitHub</title>
                     <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
                 </svg>
             </a>
-            <a href="https://t.me/mhmd_242" class="footer__links" target="_blank" aria-label="Telegram">
+            <a href="https://t.me/muhammed294" class="footer__links" target="_blank" aria-label="Telegram">
                 <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="footer__links-svg">
                     <title>Telegram</title>
                     <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
                 </svg>
             </a>
-            <a href="https://wa.me/251934958052" class="footer__links" target="_blank" aria-label="WhatsApp">
+            <a href="https://wa.me/251930845215" class="footer__links" target="_blank" aria-label="WhatsApp">
                 <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="footer__links-svg">
                     <title>WhatsApp</title>
                     <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
@@ -374,15 +413,5 @@
         </div>
     </footer>
 </body>
-
-<script
-  src="https://askly-production-92d0.up.railway.app/widget/askly.js"
-  data-key="5b20a487f5c0b204380a53b28e9e0ebe"
-  data-title="Muhammed Harun"
-  data-color="#ff6600"
-  data-position="right"
-  data-lang="en"
-  defer>
-</script>
 
 </html>

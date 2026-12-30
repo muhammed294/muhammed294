@@ -4,12 +4,13 @@ A personal portfolio website showcasing my work as a junior frontend developer.
 
 ## Live Demo
 
-[https://mhmd-242.vercel.app/](#)
+Add your Vercel link here
 
 ## Built With
 
 - HTML
 - CSS
+- Bootstrap (grid and utilities)
 
 ## Features
 
