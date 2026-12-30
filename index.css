@@ -850,3 +850,17 @@ footer {
     padding: 0.2rem 0.7rem;
     font-size: var(--font-size-small);
 }
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--font-color-primary);
+}
+.tag__logo {
+    width: 1.5rem;
+    height: 1.5rem;
+    padding: 3px;
+    background: #fff;
+    border-radius: 6px;
+}
